@@ -5,7 +5,7 @@ export default function GoogleReview() {
     <QRCodePage 
       title="Leave a Google Review" 
       description="We'd love to hear your feedback! Scan to rate us on Google."
-      url="https://g.page/review/example"
+      url="https://g.page/r/CfPfpyCNdl2FEAI/review"
       color="#2563EB" // blue-600
     />
   );
