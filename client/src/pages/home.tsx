@@ -28,7 +28,7 @@ export default function Home() {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center mt-6 mb-12"
       >
-        <div className="w-40 h-40 mb-4 flex items-center justify-center">
+        <div className="w-50 h-50 mb-4 flex items-center justify-center">
           <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain drop-shadow-lg" />
         </div>
         <h1 className="text-2xl font-semibold text-white text-center drop-shadow-md">Great Lawns Connect</h1>
