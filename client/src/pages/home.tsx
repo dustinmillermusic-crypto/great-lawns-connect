@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Card } from "@/components/ui/card";
-import { Calendar, Star, MessageSquare, Leaf } from "lucide-react";
+import { Calendar, Star, MessageSquare } from "lucide-react";
 import { motion } from "framer-motion";
+import logoUrl from "@assets/GreatLawns-Badge_1766082704951.png";
 
 const container = {
   hidden: { opacity: 0 },
@@ -27,10 +28,10 @@ export default function Home() {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center mt-8 mb-12"
       >
-        <div className="w-24 h-24 bg-white rounded-full shadow-lg p-4 mb-4 flex items-center justify-center overflow-hidden border-4 border-white">
-          <Leaf className="w-12 h-12 text-primary" />
+        <div className="w-32 h-32 mb-4 flex items-center justify-center">
+          <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain" />
         </div>
-        <h1 className="text-3xl font-semibold text-primary text-center">GreenThumb<br/>Connect</h1>
+        <h1 className="text-3xl font-semibold text-primary text-center">Great Lawns<br/>Connect</h1>
         <p className="text-muted-foreground mt-2 text-center">Technician Portal</p>
       </motion.div>
 
@@ -84,7 +85,7 @@ export default function Home() {
       </motion.div>
 
       <footer className="mt-auto py-8 text-center text-xs text-muted-foreground">
-        <p>© 2025 GreenThumb Lawncare</p>
+        <p>© 2025 Great Lawns Turf Care</p>
       </footer>
     </div>
   );
