@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Card } from "@/components/ui/card";
 import { Calendar, Star, MessageSquare } from "lucide-react";
 import { motion } from "framer-motion";
-import logoUrl from "@assets/GreatLawns-Badge-DarkBackground_1766082828462.png";
+import logoUrl from "@assets/GreatLawns-Badge_1766082704951.png";
 
 const container = {
   hidden: { opacity: 0 },
