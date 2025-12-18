@@ -26,65 +26,67 @@ export default function Home() {
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5 }}
-        className="flex flex-col items-center mt-2 mb-8 bg-white/20 backdrop-blur-sm p-6 rounded-2xl w-full"
+        className="bg-white/20 backdrop-blur-sm p-6 rounded-2xl w-full"
       >
-        <div className="w-50 h-50 mb-2 flex items-center justify-center">
-          <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain drop-shadow-lg" />
+        <div className="flex flex-col items-center mb-6">
+          <div className="w-50 h-50 mb-2 flex items-center justify-center">
+            <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain drop-shadow-lg" />
+          </div>
+          <h1 className="text-2xl font-semibold text-white text-center drop-shadow-md">Great Lawns Connect</h1>
+          <p className="text-white/80 mt-2 text-center drop-shadow">Technician Portal</p>
         </div>
-        <h1 className="text-2xl font-semibold text-white text-center drop-shadow-md">Great Lawns Connect</h1>
-        <p className="text-white/80 mt-2 text-center drop-shadow">Technician Portal</p>
+
+        <motion.div 
+          variants={container}
+          initial="hidden"
+          animate="show"
+          className="w-full space-y-4"
+        >
+          <Link href="/book">
+            <motion.div variants={item} className="cursor-pointer">
+              <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-primary hover:scale-[1.02] active:scale-[0.98] border">
+                <div className="bg-primary/10 p-3 rounded-xl">
+                  <Calendar className="w-8 h-8 text-primary" />
+                </div>
+                <div className="flex-1">
+                  <h3 className="font-bold text-lg text-foreground">Book Consultation</h3>
+                  <p className="text-sm text-muted-foreground">Schedule a new appointment</p>
+                </div>
+              </Card>
+            </motion.div>
+          </Link>
+
+          <Link href="/google-review">
+            <motion.div variants={item} className="cursor-pointer">
+              <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-blue-500 hover:scale-[1.02] active:scale-[0.98] border">
+                <div className="bg-blue-50 p-3 rounded-xl">
+                  <Star className="w-8 h-8 text-blue-500" />
+                </div>
+                <div className="flex-1">
+                  <h3 className="font-bold text-lg text-foreground">Google Review</h3>
+                  <p className="text-sm text-muted-foreground">Share feedback on Google</p>
+                </div>
+              </Card>
+            </motion.div>
+          </Link>
+
+          <Link href="/ramblin-review">
+            <motion.div variants={item} className="cursor-pointer">
+              <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-orange-500 hover:scale-[1.02] active:scale-[0.98] border">
+                <div className="bg-orange-50 p-3 rounded-xl">
+                  <MessageSquare className="w-8 h-8 text-orange-500" />
+                </div>
+                <div className="flex-1">
+                  <h3 className="font-bold text-lg text-foreground">Ramblin Review</h3>
+                  <p className="text-sm text-muted-foreground">Alternative review option</p>
+                </div>
+              </Card>
+            </motion.div>
+          </Link>
+        </motion.div>
       </motion.div>
 
-      <motion.div 
-        variants={container}
-        initial="hidden"
-        animate="show"
-        className="w-full space-y-4"
-      >
-        <Link href="/book">
-          <motion.div variants={item} className="cursor-pointer">
-            <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-primary hover:scale-[1.02] active:scale-[0.98]">
-              <div className="bg-primary/10 p-3 rounded-xl">
-                <Calendar className="w-8 h-8 text-primary" />
-              </div>
-              <div className="flex-1">
-                <h3 className="font-bold text-lg text-foreground">Book Consultation</h3>
-                <p className="text-sm text-muted-foreground">Schedule a new appointment</p>
-              </div>
-            </Card>
-          </motion.div>
-        </Link>
-
-        <Link href="/google-review">
-          <motion.div variants={item} className="cursor-pointer">
-            <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-blue-500 hover:scale-[1.02] active:scale-[0.98]">
-              <div className="bg-blue-50 p-3 rounded-xl">
-                <Star className="w-8 h-8 text-blue-500" />
-              </div>
-              <div className="flex-1">
-                <h3 className="font-bold text-lg text-foreground">Google Review</h3>
-                <p className="text-sm text-muted-foreground">Share feedback on Google</p>
-              </div>
-            </Card>
-          </motion.div>
-        </Link>
-
-        <Link href="/ramblin-review">
-          <motion.div variants={item} className="cursor-pointer">
-            <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-orange-500 hover:scale-[1.02] active:scale-[0.98]">
-              <div className="bg-orange-50 p-3 rounded-xl">
-                <MessageSquare className="w-8 h-8 text-orange-500" />
-              </div>
-              <div className="flex-1">
-                <h3 className="font-bold text-lg text-foreground">Ramblin Review</h3>
-                <p className="text-sm text-muted-foreground">Alternative review option</p>
-              </div>
-            </Card>
-          </motion.div>
-        </Link>
-      </motion.div>
-
-      <footer className="mt-auto py-8 text-center text-xs text-black drop-shadow">
+      <footer className="mt-auto py-8 text-center text-xs text-white drop-shadow">
         <p>© 2025 Great Lawns Turf Care, LLC</p>
       </footer>
     </div>
