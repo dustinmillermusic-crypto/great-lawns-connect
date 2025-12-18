@@ -40,11 +40,11 @@ export default function Home() {
           variants={container}
           initial="hidden"
           animate="show"
-          className="w-full space-y-4"
+          className="w-full space-y-3"
         >
           <Link href="/book">
             <motion.div variants={item} className="cursor-pointer">
-              <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-primary hover:scale-[1.02] active:scale-[0.98] border">
+              <Card className="p-5 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-primary hover:scale-[1.02] active:scale-[0.98] border">
                 <div className="bg-primary/10 p-3 rounded-xl">
                   <Calendar className="w-8 h-8 text-primary" />
                 </div>
@@ -58,7 +58,7 @@ export default function Home() {
 
           <Link href="/google-review">
             <motion.div variants={item} className="cursor-pointer">
-              <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-blue-500 hover:scale-[1.02] active:scale-[0.98] border">
+              <Card className="p-5 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-blue-500 hover:scale-[1.02] active:scale-[0.98] border">
                 <div className="bg-blue-50 p-3 rounded-xl">
                   <Star className="w-8 h-8 text-blue-500" />
                 </div>
@@ -72,7 +72,7 @@ export default function Home() {
 
           <Link href="/ramblin-review">
             <motion.div variants={item} className="cursor-pointer">
-              <Card className="p-6 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-orange-500 hover:scale-[1.02] active:scale-[0.98] border">
+              <Card className="p-5 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-orange-500 hover:scale-[1.02] active:scale-[0.98] border">
                 <div className="bg-orange-50 p-3 rounded-xl">
                   <MessageSquare className="w-8 h-8 text-orange-500" />
                 </div>
