@@ -5,7 +5,7 @@ export default function RamblinReview() {
     <QRCodePage 
       title="Leave a Ramblin Review" 
       description="No Google account? No problem. Scan here to leave a review."
-      url="https://ramblinreviews.com/example"
+      url="https://reviews.ramblinjackson.com/review/direct-feedback/162856"
       color="#EA580C" // orange-600
     />
   );
