@@ -1,8 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
-
 @theme inline {
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
@@ -28,85 +26,28 @@
   --color-chart-3: hsl(var(--chart-3));
   --color-chart-4: hsl(var(--chart-4));
   --color-chart-5: hsl(var(--chart-5));
-  --color-sidebar: hsl(var(--sidebar));
-  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
-  --color-sidebar-primary: hsl(var(--sidebar-primary));
-  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
-  --color-sidebar-accent: hsl(var(--sidebar-accent));
-  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
-  --color-sidebar-border: hsl(var(--sidebar-border));
-  --color-sidebar-ring: hsl(var(--sidebar-ring));
-
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-
-  --font-sans: 'Inter', sans-serif;
-  --font-display: 'Outfit', sans-serif;
 }
 
 :root {
-  /* Fresh Green Theme */
   --background: 140 20% 98%;
   --foreground: 145 30% 15%;
-
   --card: 0 0% 100%;
   --card-foreground: 145 30% 15%;
-
   --popover: 0 0% 100%;
   --popover-foreground: 145 30% 15%;
-
   --primary: 142 76% 36%;
   --primary-foreground: 0 0% 100%;
-
   --secondary: 215 25% 90%;
   --secondary-foreground: 215 25% 27%;
-
   --muted: 140 10% 94%;
   --muted-foreground: 145 10% 45%;
-
   --accent: 142 50% 92%;
   --accent-foreground: 142 76% 36%;
-
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 98%;
-
   --border: 140 10% 90%;
   --input: 140 10% 90%;
   --ring: 142 76% 36%;
-
-  --radius: 1rem;
-}
-
-.dark {
-  --background: 145 30% 10%;
-  --foreground: 140 10% 96%;
-
-  --card: 145 30% 12%;
-  --card-foreground: 140 10% 96%;
-
-  --popover: 145 30% 12%;
-  --popover-foreground: 140 10% 96%;
-
-  --primary: 142 70% 45%;
-  --primary-foreground: 145 30% 10%;
-
-  --secondary: 215 25% 20%;
-  --secondary-foreground: 140 10% 96%;
-
-  --muted: 145 20% 15%;
-  --muted-foreground: 140 10% 70%;
-
-  --accent: 142 30% 20%;
-  --accent-foreground: 142 70% 45%;
-
-  --destructive: 0 62% 30%;
-  --destructive-foreground: 0 0% 98%;
-
-  --border: 145 20% 18%;
-  --input: 145 20% 18%;
-  --ring: 142 70% 45%;
 }
 
 @layer base {
@@ -117,6 +58,6 @@
     @apply font-sans antialiased bg-background text-foreground;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display tracking-tight;
+    @apply font-semibold;
   }
 }

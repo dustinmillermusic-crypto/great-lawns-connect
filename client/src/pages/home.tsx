@@ -1,8 +1,7 @@
 import { Link } from "wouter";
 import { Card } from "@/components/ui/card";
-import { Calendar, Star, MessageSquare } from "lucide-react";
+import { Calendar, Star, MessageSquare, Leaf } from "lucide-react";
 import { motion } from "framer-motion";
-import logoUrl from "@assets/generated_images/minimalist_lawncare_logo_with_grass_blade.png";
 
 const container = {
   hidden: { opacity: 0 },
@@ -29,9 +28,9 @@ export default function Home() {
         className="flex flex-col items-center mt-8 mb-12"
       >
         <div className="w-24 h-24 bg-white rounded-full shadow-lg p-4 mb-4 flex items-center justify-center overflow-hidden border-4 border-white">
-          <img src={logoUrl} alt="GreenThumb Logo" className="w-full h-full object-contain" />
+          <Leaf className="w-12 h-12 text-primary" />
         </div>
-        <h1 className="text-3xl font-display font-bold text-primary text-center">GreenThumb<br/>Connect</h1>
+        <h1 className="text-3xl font-semibold text-primary text-center">GreenThumb<br/>Connect</h1>
         <p className="text-muted-foreground mt-2 text-center">Technician Portal</p>
       </motion.div>
 
