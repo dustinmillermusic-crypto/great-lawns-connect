@@ -5,7 +5,7 @@ export default function BookConsultation() {
     <QRCodePage 
       title="Book a Consultation" 
       description="Scan this code to schedule an appointment with our team."
-      url="https://example.com/book-consultation"
+      url="https://oncehub.com/greatlawnsdustin"
       color="#166534" // green-800
     />
   );
