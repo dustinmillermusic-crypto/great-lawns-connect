@@ -26,7 +26,7 @@ export default function Home() {
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5 }}
-        className="flex flex-col items-center mt-2 mb-8"
+        className="flex flex-col items-center mt-2 mb-8 bg-white/20 backdrop-blur-sm p-6 rounded-2xl w-full"
       >
         <div className="w-50 h-50 mb-2 flex items-center justify-center">
           <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain drop-shadow-lg" />
@@ -84,8 +84,8 @@ export default function Home() {
         </Link>
       </motion.div>
 
-      <footer className="mt-auto py-8 text-center text-xs text-white/70 drop-shadow">
-        <p>© 2025 Great Lawns Turf Care</p>
+      <footer className="mt-auto py-8 text-center text-xs text-black drop-shadow">
+        <p>© 2025 Great Lawns Turf Care, LLC</p>
       </footer>
     </div>
   );
