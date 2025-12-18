@@ -26,12 +26,12 @@ export default function Home() {
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5 }}
-        className="flex flex-col items-center mt-8 mb-12"
+        className="flex flex-col items-center mt-6 mb-12"
       >
-        <div className="w-32 h-32 mb-4 flex items-center justify-center">
+        <div className="w-40 h-40 mb-4 flex items-center justify-center">
           <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain drop-shadow-lg" />
         </div>
-        <h1 className="text-3xl font-semibold text-white text-center drop-shadow-md">Great Lawns<br/>Connect</h1>
+        <h1 className="text-2xl font-semibold text-white text-center drop-shadow-md">Great Lawns Connect</h1>
         <p className="text-white/80 mt-2 text-center drop-shadow">Technician Portal</p>
       </motion.div>
 
