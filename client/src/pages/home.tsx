@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Card } from "@/components/ui/card";
 import { Calendar, Star, MessageSquare } from "lucide-react";
 import { motion } from "framer-motion";
-import logoUrl from "@assets/GreatLawns-Badge_1766082704951.png";
+import logoUrl from "@assets/GreatLawns-Badge-DarkBackground_1766082828462.png";
 
 const container = {
   hidden: { opacity: 0 },
@@ -21,7 +21,7 @@ const item = {
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background p-6 flex flex-col items-center max-w-md mx-auto">
+    <div className="min-h-screen p-6 flex flex-col items-center max-w-md mx-auto">
       <motion.div 
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -29,10 +29,10 @@ export default function Home() {
         className="flex flex-col items-center mt-8 mb-12"
       >
         <div className="w-32 h-32 mb-4 flex items-center justify-center">
-          <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain" />
+          <img src={logoUrl} alt="Great Lawns Logo" className="w-full h-full object-contain drop-shadow-lg" />
         </div>
-        <h1 className="text-3xl font-semibold text-primary text-center">Great Lawns<br/>Connect</h1>
-        <p className="text-muted-foreground mt-2 text-center">Technician Portal</p>
+        <h1 className="text-3xl font-semibold text-white text-center drop-shadow-md">Great Lawns<br/>Connect</h1>
+        <p className="text-white/80 mt-2 text-center drop-shadow">Technician Portal</p>
       </motion.div>
 
       <motion.div 
@@ -84,7 +84,7 @@ export default function Home() {
         </Link>
       </motion.div>
 
-      <footer className="mt-auto py-8 text-center text-xs text-muted-foreground">
+      <footer className="mt-auto py-8 text-center text-xs text-white/70 drop-shadow">
         <p>© 2025 Great Lawns Turf Care</p>
       </footer>
     </div>
