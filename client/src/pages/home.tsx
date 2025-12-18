@@ -40,12 +40,12 @@ export default function Home() {
           variants={container}
           initial="hidden"
           animate="show"
-          className="w-full space-y-6"
+          className="w-full flex flex-col gap-8"
         >
           <Link href="/book">
-            <motion.div variants={item} className="cursor-pointer">
+            <motion.div variants={item} className="cursor-pointer w-full">
               <Card className="p-5 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-primary hover:scale-[1.02] active:scale-[0.98] border">
-                <div className="bg-primary/10 p-5 rounded-xl">
+                <div className="bg-primary/10 p-5 rounded-xl shrink-0">
                   <Calendar className="w-10 h-10 text-primary" />
                 </div>
                 <div className="flex-1">
@@ -57,9 +57,9 @@ export default function Home() {
           </Link>
 
           <Link href="/google-review">
-            <motion.div variants={item} className="cursor-pointer">
+            <motion.div variants={item} className="cursor-pointer w-full">
               <Card className="p-5 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-blue-500 hover:scale-[1.02] active:scale-[0.98] border">
-                <div className="bg-blue-50 p-5 rounded-xl">
+                <div className="bg-blue-50 p-5 rounded-xl shrink-0">
                   <Star className="w-10 h-10 text-blue-500" />
                 </div>
                 <div className="flex-1">
@@ -71,9 +71,9 @@ export default function Home() {
           </Link>
 
           <Link href="/ramblin-review">
-            <motion.div variants={item} className="cursor-pointer">
+            <motion.div variants={item} className="cursor-pointer w-full">
               <Card className="p-5 flex items-center gap-4 hover:shadow-lg transition-all border-l-4 border-l-orange-500 hover:scale-[1.02] active:scale-[0.98] border">
-                <div className="bg-orange-50 p-5 rounded-xl">
+                <div className="bg-orange-50 p-5 rounded-xl shrink-0">
                   <MessageSquare className="w-10 h-10 text-orange-500" />
                 </div>
                 <div className="flex-1">
